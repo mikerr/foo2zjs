@@ -40,6 +40,10 @@ static int GlobalCountryCode;
 #       define USE_CUSTOM_SWAB  1
 #endif
 
+//64bit pi OS
+#ifdef __aarch64__
+#       define USE_CUSTOM_SWAB  1
+#endif
 
 #ifdef USE_CUSTOM_SWAB
 
