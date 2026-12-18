@@ -36,7 +36,7 @@ static int GlobalLanguageCode;   // Language & country descriptors, for ICC 4.0 
 static int GlobalCountryCode;
 
                            
-#ifdef __BEOS__
+#if defined __BEOS__ || defined __aarch64__
 #       define USE_CUSTOM_SWAB  1
 #endif
 
